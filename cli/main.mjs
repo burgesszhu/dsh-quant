@@ -5,7 +5,7 @@
  * 与 presearch CLI 同哲学：纯 Node + ANSI 转义，可读的"TUI 质感"输出。
  * 首期三个栏目，全部离线可读：
  *
- *   dsh-quant repo                      46 工具仓库（6 大领域分组）
+ *   dsh-quant repo                      59 工具仓库（6 大领域分组）
  *   dsh-quant repo <firm>               机构开源仓库档案（quant-repo/）
  *   dsh-quant history                   机构档案索引（quant-history/ 53 家）
  *   dsh-quant history <firm>            某家机构档案（markdown → 可读渲染）
@@ -81,10 +81,12 @@ const DOMAINS = [
 const TOOLS = [
   { name: 'quant_market_fetch', domain: 'data', desc: '行情K线抓取（binance/okx/bybit/sina/tencent/yahoo）' },
   { name: 'quant_data_guide', domain: 'data', desc: '数据通道指南' },
+  { name: 'quant_channel_guide', domain: 'data', desc: '数据通道接入指南' },
   { name: 'quant_data_advice', domain: 'data', desc: '数据源选型建议' },
   { name: 'quant_data_compare', domain: 'data', desc: '数据通道对比' },
   { name: 'quant_data_annotate', domain: 'data', desc: '序列标注' },
   { name: 'quant_data_quality', domain: 'data', desc: '数据质量检查' },
+  { name: 'quant_data_pit', domain: 'data', desc: 'PIT/幸存者偏差检查' },
   { name: 'quant_series_stats', domain: 'data', desc: '序列统计（均值/波动/极值）' },
   { name: 'quant_series_quality', domain: 'data', desc: '序列质量诊断' },
   { name: 'quant_resample', domain: 'data', desc: 'K线重采样' },
@@ -103,6 +105,8 @@ const TOOLS = [
   { name: 'quant_factor_evaluate', domain: 'alpha', desc: '因子评估（IC/分位）' },
   { name: 'quant_factor_combine', domain: 'alpha', desc: '多因子合成' },
   { name: 'quant_factor_neutralize', domain: 'alpha', desc: '因子中性化' },
+  { name: 'quant_ic_decay', domain: 'alpha', desc: 'IC 衰减分析' },
+  { name: 'quant_factor_correlation', domain: 'alpha', desc: '因子相关性/冗余' },
   { name: 'quant_backtest', domain: 'ml', desc: '通用策略回测' },
   { name: 'quant_backtest_bollinger', domain: 'ml', desc: '布林带突破回测' },
   { name: 'quant_backtest_rsi', domain: 'ml', desc: 'RSI 反转回测' },
@@ -112,13 +116,22 @@ const TOOLS = [
   { name: 'quant_linear_model', domain: 'ml', desc: '线性模型（拟合/预测/评估）' },
   { name: 'quant_var_backtest', domain: 'ml', desc: 'VaR 回测' },
   { name: 'quant_walk_forward', domain: 'ml', desc: '滚动前推验证' },
+  { name: 'quant_layered_backtest', domain: 'ml', desc: '分层回测' },
+  { name: 'quant_attribution', domain: 'ml', desc: '收益归因' },
+  { name: 'quant_portfolio_optimize', domain: 'ml', desc: '组合权重优化' },
+  { name: 'quant_deflated_sharpe', domain: 'ml', desc: '去膨胀夏普' },
+  { name: 'quant_parameter_sensitivity', domain: 'ml', desc: '参数敏感性' },
+  { name: 'quant_rebalance_schedule', domain: 'ml', desc: '再平衡频率优化' },
   { name: 'quant_risk', domain: 'risk', desc: '风险指标' },
   { name: 'quant_drawdown', domain: 'risk', desc: '回撤分析' },
   { name: 'quant_bond', domain: 'risk', desc: '债券分析' },
   { name: 'quant_option', domain: 'risk', desc: '期权分析' },
   { name: 'quant_volatility', domain: 'risk', desc: '已实现波动率' },
+  { name: 'quant_stress_test', domain: 'risk', desc: '组合压力测试' },
   { name: 'quant_chart', domain: 'execution', desc: '图表数据（K线/标注/回测）' },
   { name: 'quant_execute_sim', domain: 'execution', desc: '执行模拟' },
+  { name: 'quant_trading_cost', domain: 'execution', desc: '交易成本估算' },
+  { name: 'quant_trade_quality', domain: 'execution', desc: '成交质量分析' },
   { name: 'quant_fund', domain: 'execution', desc: '资金曲线模拟' },
   { name: 'quant_report', domain: 'execution', desc: '研报生成' },
   { name: 'quant_research_pipeline', domain: 'execution', desc: '研究管线（PDAT→PET 全链路）' },
@@ -130,7 +143,7 @@ const TOOLS = [
 function cmdRepoTools() {
   console.log('')
   console.log(`${paint('bold', paint('cyan', 'dsh-quant'))} ${paint('dim', '— Everything-Plugin Quant OS 工具仓库')}`)
-  console.log(paint('dim', `46 tools · 6 domains · 方法开放，密钥内藏`))
+  console.log(paint('dim', `59 tools · 6 domains · 方法开放，密钥内藏`))
   console.log('')
   for (const domain of DOMAINS) {
     const tools = TOOLS.filter((t) => t.domain === domain.id)
@@ -387,7 +400,7 @@ const [, , command, ...rest] = process.argv
 function usage() {
   console.log(`${paint('bold', paint('cyan', 'dsh-quant CLI'))} ${paint('dim', '— 可读的量化终端（零依赖）')}`)
   console.log('')
-  console.log(`  ${paint('cyan', 'repo')}                         ${paint('dim', '46 工具仓库（6 领域）')}`)
+  console.log(`  ${paint('cyan', 'repo')}                         ${paint('dim', '59 工具仓库（6 领域）')}`)
   console.log(`  ${paint('cyan', 'repo <firm>')}                 ${paint('dim', '机构开源仓库档案（quant-repo/）')}`)
   console.log(`  ${paint('cyan', 'history')}                     ${paint('dim', '机构档案索引（53 家）')}`)
   console.log(`  ${paint('cyan', 'history <firm>')}              ${paint('dim', '某家机构档案')}`)

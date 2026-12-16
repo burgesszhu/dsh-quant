@@ -16,7 +16,7 @@ cordis.yml 加一行：
 - name: 'dsh-quant'
 ```
 
-46 个 `quant_*` 工具自动注册，agent 直接可见。
+59 个 `quant_*` 工具自动注册，agent 直接可见。
 
 ## 第 1 步：数据环（PDAT）——取数 + 体检
 

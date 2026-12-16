@@ -1,7 +1,7 @@
 # dsh-quant Daily 推广渠道清单（GitHub 打广告地图）
 
 > 2026-08-22 · 目标：给 dsh-quant 找 **GitHub 上的 daily 推荐/打广告
-> 渠道**，持续把项目推到更多人面前。当前基线：17⭐ · 2🍴 · 46 工具 ·
+> 渠道**，持续把项目推到更多人面前。当前基线：17⭐ · 2🍴 · 59 工具 ·
 > 103 次发布 · awesome-dsh-plugin 已收录。
 > 原则（延续既有）：产品力 > 声量 · 数字可核验 · Human Gate 手动发。
 
@@ -18,7 +18,7 @@
 
 | 列表 | 状态 | 动作 |
 |---|---|---|
-| awesome-dsh-plugin（官方）| ✅ 已收录 | 更新描述（46 工具）PR #1301 在途 |
+| awesome-dsh-plugin（官方）| ✅ 已收录 | 更新描述（59 工具）PR #1301 在途 |
 | awesome-quant（大列表）| PR #574 OPEN | 跟进 merge |
 | 0xsline/awesome-deepseek-harness | PR #346 OPEN | 跟进 |
 | Dominic789654/awesome-deepseek-harness | PR #104 OPEN | 跟进 |
@@ -30,7 +30,7 @@
 | 渠道 | 类型 | 动作 |
 |---|---|---|
 | **Reddit r/quant / r/algotrading** | daily 社区 | 教程/分享帖（非硬广）|
-| **Hacker News**（Show HN）| daily 上榜 | 里程碑时发 Show HN（46 工具 + 100+ 发布是好故事）|
+| **Hacker News**（Show HN）| daily 上榜 | 里程碑时发 Show HN（59 工具 + 100+ 发布是好故事）|
 | **V2EX / 知乎 / 公众号** | 中文 daily | 已有四线（12star promo），继续 |
 | **X（Twitter）** | daily | 已有发布规范（每 release 跟进）|
 

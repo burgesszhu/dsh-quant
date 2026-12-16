@@ -16,7 +16,7 @@ dsh 生态里与量化/金融数据相关的项目目录（awesome 风格：一�
 
 | 项目 | 类型 | 一句话 | 状态 |
 |---|---|---|---|
-| [pengpengyi92/dsh-quant](https://github.com/pengpengyi92/dsh-quant) | 量化工具箱 | 46 工具 · 6 域，pipeline 跑通 PDAT→PET | 活跃（我们）|
+| [pengpengyi92/dsh-quant](https://github.com/pengpengyi92/dsh-quant) | 量化工具箱 | 59 工具 · 6 域，pipeline 跑通 PDAT→PET | 活跃（我们）|
 | [pengpengyi92/dsh-quant-ui](https://github.com/pengpengyi92/dsh-quant-ui) | Web 工作台 | Jane Street 风 K线/净值/基金模拟 | 活跃（我们）|
 | [v587d/capital-generation](https://github.com/v587d/capital-generation) | A股数据 MCP | 11 个 fin_data__* 金融数据工具 | 收录于渠道库 |
 | [Realyujie/dsh-us-stocks](https://github.com/Realyujie/dsh-us-stocks) | 美股数据 | 行情/财报/一致预期 | 收录于渠道库 |

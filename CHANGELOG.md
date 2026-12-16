@@ -13,6 +13,13 @@ All notable changes to this project are documented here. The format follows
   [submission](https://github.com/pengpengyi92/dsh-quant/issues/109#issuecomment-6895809764).
   Maintainer status: `NOT_RUN`; no dependency, plugin registration or runtime change.
 
+### Fixed
+
+- Refresh `mcp/tools.json` and the CLI tool catalog to the 59 tools that
+  `src/index.ts` registers. Add a runtime/manifest consistency test so the
+  generated schema cannot silently drift again, and align current-facing tool
+  counts in the onboarding, MCP and contributor documentation.
+
 ## [0.92.0] - 2026-11-11
 
 FICC community and resource-directory milestone; additive minor release, no
