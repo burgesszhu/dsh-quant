@@ -1,7 +1,7 @@
 # Contributing to dsh-quant
 
 Thanks for your interest! dsh-quant is an agent-native quantitative R&D toolkit
-for DeepSeek Harness — 46 tools across 6 domains, methods open, secrets
+for DeepSeek Harness — 59 tools across 6 domains, methods open, secrets
 internal. We welcome issues, PRs, discussions, and data-provider partnerships.
 
 For a bounded first PR, see the [audited newcomer tasks](docs/GOOD_FIRST_ISSUES.md).
@@ -20,7 +20,7 @@ then run `npm run test:ficc`. Directory references do not require a new tool.
 npm install          # real npm deps (no workspace symlinks needed)
 npm run build        # tsc → lib/
 npm run typecheck:market-tests # Node-only market test types, no DOM globals
-npm test             # 174 unit cases + 4 real-Loader composition cases
+npm test             # offline unit + real-Loader composition cases
 npm run test:verify  # live integration (public market/GitHub/npm APIs — needs network)
 npm run gen:tools    # regenerate mcp/tools.json after tool changes
 ```

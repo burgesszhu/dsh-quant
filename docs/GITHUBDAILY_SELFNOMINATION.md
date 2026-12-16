@@ -6,14 +6,14 @@
 
 ## 标题
 
-【自荐】dsh-quant 🐳 — AI 原生的量化研究操作系统（46 工具 · 6 域 · 100+ 次发布）
+【自荐】dsh-quant 🐳 — AI 原生的量化研究操作系统（59 工具 · 6 域 · 100+ 次发布）
 
 ## 正文
 
 ### 项目简介
 
 **dsh-quant**（DeepQuant Harness）是一个 **AI 原生 / Agent 原生**的量化研究工具箱 ——
-把量化研究的完整链路（数据 → 因子 → 模型 → 风控 → 执行）做成了 **46 个纯函数工具 ·
+把量化研究的完整链路（数据 → 因子 → 模型 → 风控 → 执行）做成了 **59 个纯函数工具 ·
 6 大领域**，任何 AI Agent 或开发者都能直接调用。
 
 - **仓库**: https://github.com/pengpengyi92/dsh-quant
@@ -23,7 +23,7 @@
 
 ### 核心亮点
 
-1. **46 工具 · 6 域全链路**：data（行情/质量/渠道指南）· alpha（指标/因子/中性化）·
+1. **59 工具 · 6 域全链路**：data（行情/质量/渠道指南）· alpha（指标/因子/中性化）·
    ML（回测/walk-forward/线性模型）· risk（VaR/CVaR/回撤/期权/债券）·
    execution（模拟基金/报告/图表）· ecosystem（GitHub/npm 生态洞察）
 2. **AI-native 设计**：每个工具带模型可读的 schema + 对齐契约（null 对齐 / 无未来
@@ -48,7 +48,7 @@
 
 ### Title
 
-Self-nominate: dsh-quant 🐳 — AI-native Quant Research OS (46 tools · 6 domains · 100+ releases)
+Self-nominate: dsh-quant 🐳 — AI-native Quant Research OS (59 tools · 6 domains · 100+ releases)
 
 ### Body
 
@@ -63,7 +63,7 @@ hand-computed baselines) — agents can use it out of the box.
 - Site: https://dsh-quant-site.pages.dev
 - Listed in awesome-dsh-plugin (one-click install via dsh-market)
 
-Highlights: 46 tools · 6 domains · 179 hand-computed unit tests · zero runtime deps ·
+Highlights: 59 tools · 6 domains · hand-computed unit tests · zero runtime deps ·
 100+ automated releases · 94 quant-firm archives + 48 research reports included.
 **One plugin, the whole quant research pipeline.** PRs and issues welcome — everything is a plugin 🐳
 
